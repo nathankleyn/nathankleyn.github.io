@@ -39,7 +39,7 @@ set -eo pipefail
 
 foo () {
     echo "I should be printed first!"
-    false || echo "I should be printed last!" && return 1
+    false || { echo "I should be printed last!"; return 1; }
     echo "I should not be printed?"
 }
 
