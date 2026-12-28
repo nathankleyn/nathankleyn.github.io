@@ -1,6 +1,6 @@
 ---
 layout: post
-title: The Surpring Behaviour Of `set -e` In Shell Functions
+title: The Surprising Behaviour Of `set -e` In Shell Functions
 ---
 
 Today I just learned something about shell/bash that I never knew before which caused me quite a bit of confusion.

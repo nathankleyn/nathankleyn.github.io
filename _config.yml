@@ -7,7 +7,7 @@ permalink: pretty
 # Setup
 title: 'Nathan Kleyn'
 tagline: 'The musings of a programming fanatic'
-description: 'Scala by day — Rust, Ruby and Haskell by night. I hail from London.'
+description: 'TypeScript by day — Rust, Ruby and Haskell by night. I hail from London.'
 url: https://nathankleyn.com
 baseurl: /
 include: ['.well-known']
